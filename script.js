@@ -13,6 +13,14 @@ function pokeSearch(){
   request.open("GET", url, true);
   
   // use the onload method to process the api data and upfate our HTML
-  
+  request.onload = function(){
+    
+    // if the request does not find the results for the searched pokemon
+    // return an error notice 
+    if(this.request == "Not Found"){
+      $("#res").text('Search Result for: " ' + pokemon + ' " ');
+      $("#pokeid").text("This is not an official pokemon in the pokedex");
+    }
+  }
 }
 
