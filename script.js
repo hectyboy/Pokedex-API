@@ -6,5 +6,13 @@ function pokeSearch(){
   // connect with api server
   let request = new XMLHttpRequest();
   
+  // create a variable that will contain the url and a specific parameter 
+  
+  let url = "https://pokeapi.co/api/v2/pokemon" + pokemon;
+  // open the connection with the server and api
+  request.open("GET", url, true);
+  
+  // use the onload method to process the api data and upfate our HTML
   
 }
+
