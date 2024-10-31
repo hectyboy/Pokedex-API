@@ -26,8 +26,18 @@ function pokeSearch(){
         let data = JSON.parse(this.response);
       // if there are no error on the data request
       // and the data is successfully recieved, process if statement
-      if(request.status >= 200 && request.status <)
+      if(request.status >= 200 && request.status < 400){
+        // assign the variable frontImg the url value of the searched pokemon img
+        let frontImg = data.sprites.front_default;
+        // assign the variable pokeID the id value of the researched pokemon
+        let pokeID = data.weight;
+        
+        // update the divs with the corresponding information
+        $("#res").text()
+        $("#pokeId").text()
+        
       }
+    }
   }
 }
 
