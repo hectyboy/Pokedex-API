@@ -20,7 +20,14 @@ function pokeSearch(){
     if(this.request == "Not Found"){
       $("#res").text('Search Result for: " ' + pokemon + ' " ');
       $("#pokeid").text("This is not an official pokemon in the pokedex");
-    }
+    }else{
+        // if results were found
+        // we'll process that XML dtata into JSON
+        let data = JSON.parse(this.response);
+      // if there are no error on the data request
+      // and the data is successfully recieved, process if statement
+      if(request.status >= 200 && request.status <)
+      }
   }
 }
 
