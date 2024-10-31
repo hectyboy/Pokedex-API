@@ -30,11 +30,13 @@ function pokeSearch(){
         // assign the variable frontImg the url value of the searched pokemon img
         let frontImg = data.sprites.front_default;
         // assign the variable pokeID the id value of the researched pokemon
-        let pokeID = data.weight;
+        let pokeID = data.id;
+        
+        // assign the variable pokeWeight 
         
         // update the divs with the corresponding information
-        $("#res").text('Search Result for: " ' + pokemon + '"  ');
-        $("#pokeId").text("This is polemon's ID in the pokedex");
+        $("#res").text('Search Result for: " ' + pokemon + ' "  ');
+        $("#pokeId").text("This is polemon's ID in the pokedex is: " + pokeID);
         $("#front").attr("src", frontImg);
       }
     }
