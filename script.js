@@ -33,11 +33,13 @@ function pokeSearch(){
         let pokeID = data.weight;
         
         // update the divs with the corresponding information
-        $("#res").text()
-        $("#pokeId").text()
-        
+        $("#res").text('Search Result for: " ' + pokemon + '"  ');
+        $("#pokeId").text("This is polemon's ID in the pokedex");
+        $("#front").attr("src", frontImg);
       }
     }
   }
+  // send the apui request
+  request.send()
 }
 
